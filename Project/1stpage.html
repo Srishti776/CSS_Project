@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f8f8;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    min-height:100vh;
+}
+
+.left{
+    width:48%;
+}
+
+.left h5{
+    color:#8d8d8d;
+    letter-spacing:2px;
+    margin-bottom:20px;
+}
+
+.left h1{
+    font-size:60px;
+    color:#143c3c;
+    margin-bottom:20px;
+}
+
+.left p{
+    color:#666;
+    font-size:18px;
+    line-height:30px;
+    margin-bottom:30px;
+}
+
+.buttons{
+    display:flex;
+    gap:20px;
+}
+
+.btn1{
+    background:#0b4f4b;
+    color:#fff;
+    padding:15px 30px;
+    border:none;
+    border-radius:40px;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+.btn1:hover{
+    background:#12806e;
+}
+
+.btn2{
+    background:white;
+    color:#0b4f4b;
+    padding:15px 30px;
+    border:2px solid #0b4f4b;
+    border-radius:40px;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+.btn2:hover{
+    background:#0b4f4b;
+    color:white;
+}
+
+.right{
+    width:42%;
+    display:flex;
+    justify-content:center;
+}
+
+.card{
+    width:400px;
+    height:400px;
+    background:linear-gradient(#1cc9c8,#0b8b76);
+    border-radius:25px;
+    position:relative;
+}
+
+.stem{
+    width:8px;
+    height:150px;
+    background:#103c34;
+    position:absolute;
+    top:90px;
+    left:195px;
+}
+
+.leaf{
+    width:70px;
+    height:45px;
+    background:#0d6c58;
+    border-radius:50%;
+    position:absolute;
+}
+
+.leaf1{
+    top:90px;
+    left:145px;
+}
+
+.leaf2{
+    top:145px;
+    left:130px;
+}
+
+.leaf3{
+    top:110px;
+    left:200px;
+    background:#3de2ef;
+}
+
+.pot{
+    width:90px;
+    height:80px;
+    background:#e0a800;
+    position:absolute;
+    bottom:70px;
+    left:155px;
+    border-radius:8px;
+}
+    </style>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="left">
+        <h5>INDOOR PLANT STUDIO</h5>
+
+        <h1>Grow a room that <br> breathes with you.</h1>
+
+        <p>
+            Verdant is a tiny studio pairing hardy houseplants with simple,
+            honest care advice. No jargon — just greener days.
+        </p>
+
+        <div class="buttons">
+            <button class="btn1">Start your collection</button>
+            <button class="btn2">Learn the basics</button>
+        </div>
+    </div>
+
+    <div class="right">
+        <div class="card">
+            <div class="plant">
+                <div class="stem"></div>
+                <div class="leaf leaf1"></div>
+                <div class="leaf leaf2"></div>
+                <div class="leaf leaf3"></div>
+                <div class="pot"></div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
+</body>
+</html>
